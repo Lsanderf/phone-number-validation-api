@@ -17,8 +17,7 @@ public class PhoneNumberService {
 
     public PhoneNumber validar(String number) throws IOException, InterruptedException {
 
-        String api = "[YOUR API]";
-        //GET YOUR FREE API HERE https://docs.apilayer.com/numverify/docs/quickstart-guide
+        String api = System.getenv("NUMVERIFY_API_KEY");
         String chave = "http://apilayer.net/api/validate?access_key=" + api + "&number=" + number;
 
 
